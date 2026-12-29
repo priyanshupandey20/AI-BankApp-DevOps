@@ -34,3 +34,7 @@ build/
 
 ### Claude ###
 CLAUDE.md
+**/secrets.yml
+**/.env
+*.pem
+*.key
